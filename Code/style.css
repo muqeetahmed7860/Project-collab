@@ -1,0 +1,135 @@
+:root {
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#94a3b8;
+  --accent:#7c3aed;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(180deg,#071029 0%,#041022 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: #e6eef8;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.6);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+p.lead {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+}
+
+button#addBtn {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 0;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+ul#list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+li.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.02);
+}
+
+li.item .title {
+  flex: 1;
+  word-break: break-word;
+}
+
+li.item.completed .title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.02);
+  color: var(--muted);
+}
+
+.btn.del {
+  background: rgba(255,40,40,0.12);
+  color: #ffb4b4;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.empty {
+  padding: 18px;
+  border-radius: 8px;
+  text-align: center;
+  color: var(--muted);
+  background: rgba(255,255,255,0.01);
+}
+
+@media (max-width:420px) {
+  .container { padding: 14px; }
+  h1 { font-size: 18px; }
+}
